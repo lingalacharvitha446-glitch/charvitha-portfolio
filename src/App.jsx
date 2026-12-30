@@ -129,7 +129,7 @@ export default function App() {
             <p className="hero-name">I'm Charvitha Lingala — an aspiring software developer with an interest in web development, problem-solving, and creating useful applications.</p>
             <div className="hero-cta">
               <a className="button button-dark" href="#projects">Explore projects <span>↗</span></a>
-              <a className="button button-outline" href="/Charvitha-Lingala-CV.pdf" target="_blank" rel="noreferrer">View résumé <span>↓</span></a>
+              <a className="button button-outline" href="/Resume_1.pdf" target="_blank" rel="noreferrer">View résumé <span>↓</span></a>
             </div>
             <div className="hero-meta">
               <span>Hyderabad, Telangana, India</span>
